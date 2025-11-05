@@ -1,0 +1,4 @@
+This is a sample file for hash function testing.
+It contains multiple lines of text.
+Hash functions can process files of any size.
+This demonstrates file integrity checking.
